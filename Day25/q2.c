@@ -1,7 +1,7 @@
 /*
 * Name : Naman Vikram Singh
 * Roll : 590042641
-* Day : 25 Question: 1
+* Day : 25 Question: 2
 * Date : 10-09-2026
 *
 * PROBLEM STATEMENT:
