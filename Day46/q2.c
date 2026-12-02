@@ -1,0 +1,46 @@
+/*
+* Name: Naman VIkram Singh
+* Roll : 590042641
+* Day : 46 Question 2
+* Date: 1-11-2026
+*
+* PROBLEM STATEMENT:
+* Find the first repeating lowercase alphabet in a string.
+*/
+
+#include <stdio.h>
+
+int main()
+{
+    char str[100];
+    int i, j, found = 0;
+
+    printf("Enter a string: ");
+    fgets(str, sizeof(str), stdin);
+
+    for(i = 0; str[i] != '\0' && str[i] != '\n'; i++)
+    {
+        if(str[i] >= 'a' && str[i] <= 'z')
+        {
+            for(j = i + 1; str[j] != '\0' && str[j] != '\n'; j++)
+            {
+                if(str[i] == str[j])
+                {
+                    printf("First repeating character = %c", str[i]);
+                    found = 1;
+                    break;
+                }
+            }
+        }
+
+        if(found == 1)
+            break;
+    }
+
+    if(found == 0)
+    {
+        printf("No repeating lowercase alphabet found.");
+    }
+
+    return 0;
+}
