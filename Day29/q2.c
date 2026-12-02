@@ -1,0 +1,42 @@
+/*
+* Name: Naman VIkram Singh
+* Roll : 590042641
+* Day : 29 Question 2
+* Date: 1-11-2026
+*
+* PROBLEM STATEMENT:
+* <Q58: Find the maximum and minimum element in an array.
+
+*/
+#include <stdio.h>
+
+int main()
+{
+    int a[100], n, i, max, min;
+
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+
+    printf("Enter array elements:\n");
+
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &a[i]);
+    }
+
+    max = min = a[0];
+
+    for(i = 1; i < n; i++)
+    {
+        if(a[i] > max)
+            max = a[i];
+
+        if(a[i] < min)
+            min = a[i];
+    }
+
+    printf("Maximum element = %d\n", max);
+    printf("Minimum element = %d", min);
+
+    return 0;
+}
