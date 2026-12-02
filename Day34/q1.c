@@ -1,0 +1,55 @@
+/*
+* Name: Naman VIkram Singh
+* Roll : 590042641
+* Day : 34 Question 1
+* Date: 1-11-2026
+*
+* PROBLEM STATEMENT:
+* <Insert an element in an array at a given position.>
+*/
+#include <stdio.h>
+
+int main()
+{
+    int a[100], n, i, num, pos;
+
+    printf("Enter size of array: ");
+    scanf("%d", &n);
+
+    printf("Enter array elements:\n");
+
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &a[i]);
+    }
+
+    printf("Enter element to insert: ");
+    scanf("%d", &num);
+
+    printf("Enter position: ");
+    scanf("%d", &pos);
+
+    if(pos < 1 || pos > n + 1)
+    {
+        printf("Invalid position");
+    }
+    else
+    {
+        for(i = n; i >= pos; i--)
+        {
+            a[i] = a[i - 1];
+        }
+
+        a[pos - 1] = num;
+        n++;
+
+        printf("Array after insertion:\n");
+
+        for(i = 0; i < n; i++)
+        {
+            printf("%d ", a[i]);
+        }
+    }
+
+    return 0;
+}
